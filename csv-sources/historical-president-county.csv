@@ -1579,11 +1579,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1892,FL,Martin,Weaver,independent,1,114
 11/8/1892,FL,Martin,Bidwell,independent,4,114
 11/8/1892,FL,Martin,Other,other,0,114
-11/8/1892,FL,Miami-Dade,Cleveland,democrat,109,114
-11/8/1892,FL,Miami-Dade,Harrison,republican,0,114
-11/8/1892,FL,Miami-Dade,Weaver,independent,1,114
-11/8/1892,FL,Miami-Dade,Bidwell,independent,4,114
-11/8/1892,FL,Miami-Dade,Other,other,0,114
+11/8/1892,FL,Dade,Cleveland,democrat,109,114
+11/8/1892,FL,Dade,Harrison,republican,0,114
+11/8/1892,FL,Dade,Weaver,independent,1,114
+11/8/1892,FL,Dade,Bidwell,independent,4,114
+11/8/1892,FL,Dade,Other,other,0,114
 11/8/1892,FL,Monroe,Cleveland,democrat,767,843
 11/8/1892,FL,Monroe,Harrison,republican,0,843
 11/8/1892,FL,Monroe,Weaver,independent,67,843
@@ -15689,9 +15689,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1896,FL,Martin,Bryan,democrat,372,792
 11/3/1896,FL,Martin,McKinley,republican,368,792
 11/3/1896,FL,Martin,Other,other,52,792
-11/3/1896,FL,Miami-Dade,Bryan,democrat,372,792
-11/3/1896,FL,Miami-Dade,McKinley,republican,368,792
-11/3/1896,FL,Miami-Dade,Other,other,52,792
+11/3/1896,FL,Dade,Bryan,democrat,372,792
+11/3/1896,FL,Dade,McKinley,republican,368,792
+11/3/1896,FL,Dade,Other,other,52,792
 11/3/1896,FL,Monroe,Bryan,democrat,452,906
 11/3/1896,FL,Monroe,McKinley,republican,369,906
 11/3/1896,FL,Monroe,Other,other,85,906
@@ -25265,11 +25265,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1900,FL,Martin,Swallow,independent,100,1365
 11/6/1900,FL,Martin,Debs,independent,16,1365
 11/6/1900,FL,Martin,Other,other,54,1365
-11/6/1900,FL,Miami-Dade,Bryan,democrat,806,1365
-11/6/1900,FL,Miami-Dade,McKinley,republican,389,1365
-11/6/1900,FL,Miami-Dade,Swallow,independent,100,1365
-11/6/1900,FL,Miami-Dade,Debs,independent,16,1365
-11/6/1900,FL,Miami-Dade,Other,other,54,1365
+11/6/1900,FL,Dade,Bryan,democrat,806,1365
+11/6/1900,FL,Dade,McKinley,republican,389,1365
+11/6/1900,FL,Dade,Swallow,independent,100,1365
+11/6/1900,FL,Dade,Debs,independent,16,1365
+11/6/1900,FL,Dade,Other,other,54,1365
 11/6/1900,FL,Monroe,Bryan,democrat,747,1129
 11/6/1900,FL,Monroe,McKinley,republican,254,1129
 11/6/1900,FL,Monroe,Swallow,independent,56,1129
@@ -40486,12 +40486,12 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1904,FL,Martin,Swallow,independent,0,1275
 11/8/1904,FL,Martin,Watson,independent,22,1275
 11/8/1904,FL,Martin,Other,other,0,1275
-11/8/1904,FL,Miami-Dade,Parker,democrat,887,1275
-11/8/1904,FL,Miami-Dade,Roosevelt,republican,307,1275
-11/8/1904,FL,Miami-Dade,Debs,independent,59,1275
-11/8/1904,FL,Miami-Dade,Swallow,independent,0,1275
-11/8/1904,FL,Miami-Dade,Watson,independent,22,1275
-11/8/1904,FL,Miami-Dade,Other,other,0,1275
+11/8/1904,FL,Dade,Parker,democrat,887,1275
+11/8/1904,FL,Dade,Roosevelt,republican,307,1275
+11/8/1904,FL,Dade,Debs,independent,59,1275
+11/8/1904,FL,Dade,Swallow,independent,0,1275
+11/8/1904,FL,Dade,Watson,independent,22,1275
+11/8/1904,FL,Dade,Other,other,0,1275
 11/8/1904,FL,Monroe,Parker,democrat,680,1111
 11/8/1904,FL,Monroe,Roosevelt,republican,287,1111
 11/8/1904,FL,Monroe,Debs,independent,75,1111
@@ -58381,12 +58381,12 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1908,FL,Martin,Chafin,independent,53,1586
 11/3/1908,FL,Martin,Watson,independent,108,1586
 11/3/1908,FL,Martin,Other,other,29,1586
-11/3/1908,FL,Miami-Dade,Bryan,democrat,961,1586
-11/3/1908,FL,Miami-Dade,Taft,republican,275,1586
-11/3/1908,FL,Miami-Dade,Debs,independent,160,1586
-11/3/1908,FL,Miami-Dade,Chafin,independent,53,1586
-11/3/1908,FL,Miami-Dade,Watson,independent,108,1586
-11/3/1908,FL,Miami-Dade,Other,other,29,1586
+11/3/1908,FL,Dade,Bryan,democrat,961,1586
+11/3/1908,FL,Dade,Taft,republican,275,1586
+11/3/1908,FL,Dade,Debs,independent,160,1586
+11/3/1908,FL,Dade,Chafin,independent,53,1586
+11/3/1908,FL,Dade,Watson,independent,108,1586
+11/3/1908,FL,Dade,Other,other,29,1586
 11/3/1908,FL,Monroe,Bryan,democrat,630,1166
 11/3/1908,FL,Monroe,Taft,republican,227,1166
 11/3/1908,FL,Monroe,Debs,independent,239,1166
@@ -76820,12 +76820,12 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1912,FL,Martin,Debs,independent,77,725
 11/5/1912,FL,Martin,Chafin,independent,13,725
 11/5/1912,FL,Martin,Other,other,0,725
-11/5/1912,FL,Miami-Dade,Wilson,democrat,1171,1782
-11/5/1912,FL,Miami-Dade,Taft,republican,99,1782
-11/5/1912,FL,Miami-Dade,Roosevelt,independent,291,1782
-11/5/1912,FL,Miami-Dade,Debs,independent,188,1782
-11/5/1912,FL,Miami-Dade,Chafin,independent,33,1782
-11/5/1912,FL,Miami-Dade,Other,other,0,1782
+11/5/1912,FL,Dade,Wilson,democrat,1171,1782
+11/5/1912,FL,Dade,Taft,republican,99,1782
+11/5/1912,FL,Dade,Roosevelt,independent,291,1782
+11/5/1912,FL,Dade,Debs,independent,188,1782
+11/5/1912,FL,Dade,Chafin,independent,33,1782
+11/5/1912,FL,Dade,Other,other,0,1782
 11/5/1912,FL,Monroe,Wilson,democrat,1023,1836
 11/5/1912,FL,Monroe,Taft,republican,414,1836
 11/5/1912,FL,Monroe,Roosevelt,independent,152,1836
@@ -95126,11 +95126,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/7/1916,FL,Martin,Benson,independent,194,1403
 11/7/1916,FL,Martin,No Candidate,independent,0,1403
 11/7/1916,FL,Martin,Other,other,173,1403
-11/7/1916,FL,Miami-Dade,Wilson,democrat,1654,2867
-11/7/1916,FL,Miami-Dade,Hughes,republican,629,2867
-11/7/1916,FL,Miami-Dade,Benson,independent,301,2867
-11/7/1916,FL,Miami-Dade,No Candidate,independent,0,2867
-11/7/1916,FL,Miami-Dade,Other,other,283,2867
+11/7/1916,FL,Dade,Wilson,democrat,1654,2867
+11/7/1916,FL,Dade,Hughes,republican,629,2867
+11/7/1916,FL,Dade,Benson,independent,301,2867
+11/7/1916,FL,Dade,No Candidate,independent,0,2867
+11/7/1916,FL,Dade,Other,other,283,2867
 11/7/1916,FL,Monroe,Wilson,democrat,730,1431
 11/7/1916,FL,Monroe,Hughes,republican,345,1431
 11/7/1916,FL,Monroe,Benson,independent,249,1431
@@ -110642,11 +110642,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/2/1920,FL,Martin,Debs,independent,308,3886
 11/2/1920,FL,Martin,Ferguson,independent,0,3886
 11/2/1920,FL,Martin,Other,other,198,3886
-11/2/1920,FL,Miami-Dade,Cox,democrat,4288,8078
-11/2/1920,FL,Miami-Dade,Eisenhower,republican,3077,8078
-11/2/1920,FL,Miami-Dade,Debs,independent,375,8078
-11/2/1920,FL,Miami-Dade,Ferguson,independent,0,8078
-11/2/1920,FL,Miami-Dade,Other,other,338,8078
+11/2/1920,FL,Dade,Cox,democrat,4288,8078
+11/2/1920,FL,Dade,Eisenhower,republican,3077,8078
+11/2/1920,FL,Dade,Debs,independent,375,8078
+11/2/1920,FL,Dade,Ferguson,independent,0,8078
+11/2/1920,FL,Dade,Other,other,338,8078
 11/2/1920,FL,Monroe,Cox,democrat,979,1747
 11/2/1920,FL,Monroe,Eisenhower,republican,510,1747
 11/2/1920,FL,Monroe,Debs,independent,149,1747
@@ -125827,10 +125827,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/4/1924,FL,Martin,Coolidge,republican,1726,3741
 11/4/1924,FL,Martin,La Follette,independent,375,3741
 11/4/1924,FL,Martin,Other,other,97,3741
-11/4/1924,FL,Miami-Dade,Davis,democrat,3474,10583
-11/4/1924,FL,Miami-Dade,Coolidge,republican,2753,10583
-11/4/1924,FL,Miami-Dade,La Follette,independent,1014,10583
-11/4/1924,FL,Miami-Dade,Other,other,3170,10583
+11/4/1924,FL,Dade,Davis,democrat,3474,10583
+11/4/1924,FL,Dade,Coolidge,republican,2753,10583
+11/4/1924,FL,Dade,La Follette,independent,1014,10583
+11/4/1924,FL,Dade,Other,other,3170,10583
 11/4/1924,FL,Monroe,Davis,democrat,835,1232
 11/4/1924,FL,Monroe,Coolidge,republican,262,1232
 11/4/1924,FL,Monroe,La Follette,independent,113,1232
@@ -137920,9 +137920,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1928,FL,Martin,Smith,democrat,474,1211
 11/6/1928,FL,Martin,Hoover,republican,703,1211
 11/6/1928,FL,Martin,Other,other,34,1211
-11/6/1928,FL,Miami-Dade,Smith,democrat,10136,26368
-11/6/1928,FL,Miami-Dade,Hoover,republican,15860,26368
-11/6/1928,FL,Miami-Dade,Other,other,372,26368
+11/6/1928,FL,Dade,Smith,democrat,10136,26368
+11/6/1928,FL,Dade,Hoover,republican,15860,26368
+11/6/1928,FL,Dade,Other,other,372,26368
 11/6/1928,FL,Monroe,Smith,democrat,1899,3092
 11/6/1928,FL,Monroe,Hoover,republican,1142,3092
 11/6/1928,FL,Monroe,Other,other,51,3092
@@ -147570,10 +147570,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1932,FL,Martin,Hoover,republican,379,1207
 11/8/1932,FL,Martin,Thomas,independent,3,1207
 11/8/1932,FL,Martin,Other,other,0,1207
-11/8/1932,FL,Miami-Dade,Roosevelt,democrat,17820,27139
-11/8/1932,FL,Miami-Dade,Hoover,republican,9244,27139
-11/8/1932,FL,Miami-Dade,Thomas,independent,75,27139
-11/8/1932,FL,Miami-Dade,Other,other,0,27139
+11/8/1932,FL,Dade,Roosevelt,democrat,17820,27139
+11/8/1932,FL,Dade,Hoover,republican,9244,27139
+11/8/1932,FL,Dade,Thomas,independent,75,27139
+11/8/1932,FL,Dade,Other,other,0,27139
 11/8/1932,FL,Monroe,Roosevelt,democrat,2838,3181
 11/8/1932,FL,Monroe,Hoover,republican,336,3181
 11/8/1932,FL,Monroe,Thomas,independent,7,3181
@@ -159996,10 +159996,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1936,FL,Martin,Landon,republican,327,1105
 11/3/1936,FL,Martin,Lemke,independent,0,1105
 11/3/1936,FL,Martin,Other,other,0,1105
-11/3/1936,FL,Miami-Dade,Roosevelt,democrat,28007,38323
-11/3/1936,FL,Miami-Dade,Landon,republican,10295,38323
-11/3/1936,FL,Miami-Dade,Lemke,independent,0,38323
-11/3/1936,FL,Miami-Dade,Other,other,21,38323
+11/3/1936,FL,Dade,Roosevelt,democrat,28007,38323
+11/3/1936,FL,Dade,Landon,republican,10295,38323
+11/3/1936,FL,Dade,Lemke,independent,0,38323
+11/3/1936,FL,Dade,Other,other,21,38323
 11/3/1936,FL,Monroe,Roosevelt,democrat,2605,2887
 11/3/1936,FL,Monroe,Landon,republican,282,2887
 11/3/1936,FL,Monroe,Lemke,independent,0,2887
@@ -172089,9 +172089,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1940,FL,Martin,Roosevelt,democrat,1018,1614
 11/5/1940,FL,Martin,Willkie,republican,596,1614
 11/5/1940,FL,Martin,Other,other,0,1614
-11/5/1940,FL,Miami-Dade,Roosevelt,democrat,51921,77145
-11/5/1940,FL,Miami-Dade,Willkie,republican,25224,77145
-11/5/1940,FL,Miami-Dade,Other,other,0,77145
+11/5/1940,FL,Dade,Roosevelt,democrat,51921,77145
+11/5/1940,FL,Dade,Willkie,republican,25224,77145
+11/5/1940,FL,Dade,Other,other,0,77145
 11/5/1940,FL,Monroe,Roosevelt,democrat,4102,4565
 11/5/1940,FL,Monroe,Willkie,republican,463,4565
 11/5/1940,FL,Monroe,Other,other,0,4565
@@ -181739,10 +181739,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/7/1944,FL,Martin,Dewey,republican,530,1490
 11/7/1944,FL,Martin,Texas Regulars,southern democrat,0,1490
 11/7/1944,FL,Martin,Other,other,0,1490
-11/7/1944,FL,Miami-Dade,Roosevelt,democrat,60100,90457
-11/7/1944,FL,Miami-Dade,Dewey,republican,30357,90457
-11/7/1944,FL,Miami-Dade,Texas Regulars,southern democrat,0,90457
-11/7/1944,FL,Miami-Dade,Other,other,0,90457
+11/7/1944,FL,Dade,Roosevelt,democrat,60100,90457
+11/7/1944,FL,Dade,Dewey,republican,30357,90457
+11/7/1944,FL,Dade,Texas Regulars,southern democrat,0,90457
+11/7/1944,FL,Dade,Other,other,0,90457
 11/7/1944,FL,Monroe,Roosevelt,democrat,3882,4448
 11/7/1944,FL,Monroe,Dewey,republican,566,4448
 11/7/1944,FL,Monroe,Texas Regulars,southern democrat,0,4448
@@ -194495,11 +194495,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/2/1948,FL,Martin,Thurmond,southern democrat,323,2114
 11/2/1948,FL,Martin,Wallace,independent,28,2114
 11/2/1948,FL,Martin,Other,other,0,2114
-11/2/1948,FL,Miami-Dade,Truman,democrat,59681,111512
-11/2/1948,FL,Miami-Dade,Dewey,republican,41301,111512
-11/2/1948,FL,Miami-Dade,Thurmond,southern democrat,7136,111512
-11/2/1948,FL,Miami-Dade,Wallace,independent,3394,111512
-11/2/1948,FL,Miami-Dade,Other,other,0,111512
+11/2/1948,FL,Dade,Truman,democrat,59681,111512
+11/2/1948,FL,Dade,Dewey,republican,41301,111512
+11/2/1948,FL,Dade,Thurmond,southern democrat,7136,111512
+11/2/1948,FL,Dade,Wallace,independent,3394,111512
+11/2/1948,FL,Dade,Other,other,0,111512
 11/2/1948,FL,Monroe,Truman,democrat,3759,4503
 11/2/1948,FL,Monroe,Dewey,republican,548,4503
 11/2/1948,FL,Monroe,Thurmond,southern democrat,122,4503
@@ -209364,9 +209364,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/4/1952,FL,Martin,Stevenson,democrat,1262,3570
 11/4/1952,FL,Martin,Eisenhower,republican,2308,3570
 11/4/1952,FL,Martin,Other,other,0,3570
-11/4/1952,FL,Miami-Dade,Stevenson,democrat,93022,215196
-11/4/1952,FL,Miami-Dade,Eisenhower,republican,122174,215196
-11/4/1952,FL,Miami-Dade,Other,other,0,215196
+11/4/1952,FL,Dade,Stevenson,democrat,93022,215196
+11/4/1952,FL,Dade,Eisenhower,republican,122174,215196
+11/4/1952,FL,Dade,Other,other,0,215196
 11/4/1952,FL,Monroe,Stevenson,democrat,4941,7884
 11/4/1952,FL,Monroe,Eisenhower,republican,2943,7884
 11/4/1952,FL,Monroe,Other,other,0,7884
@@ -219014,10 +219014,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1956,FL,Martin,Eisenhower,republican,2997,4387
 11/6/1956,FL,Martin,Andrews,southern democrat,0,4387
 11/6/1956,FL,Martin,Other,other,3,4387
-11/6/1956,FL,Miami-Dade,Stevenson,democrat,105559,236522
-11/6/1956,FL,Miami-Dade,Eisenhower,republican,130938,236522
-11/6/1956,FL,Miami-Dade,Andrews,southern democrat,0,236522
-11/6/1956,FL,Miami-Dade,Other,other,25,236522
+11/6/1956,FL,Dade,Stevenson,democrat,105559,236522
+11/6/1956,FL,Dade,Eisenhower,republican,130938,236522
+11/6/1956,FL,Dade,Andrews,southern democrat,0,236522
+11/6/1956,FL,Dade,Other,other,25,236522
 11/6/1956,FL,Monroe,Stevenson,democrat,4327,7668
 11/6/1956,FL,Monroe,Eisenhower,republican,3337,7668
 11/6/1956,FL,Monroe,Andrews,southern democrat,0,7668

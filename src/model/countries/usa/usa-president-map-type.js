@@ -1730,7 +1730,15 @@ const USAPresidentMapType = new MapType(
         return "svg-sources/usa-governor-map.svg"
       }
       
-      if (dateYear < 2001)
+      if (dateYear < 1995)
+      {
+        return ["svg-sources/usa-counties-map-1994.svg", currentMapZoomRegion]
+      }
+      else if (dateYear < 1997)
+      {
+        return ["svg-sources/usa-counties-map-1995.svg", currentMapZoomRegion]
+      }
+      else if (dateYear < 2001)
       {
         return ["svg-sources/usa-counties-map-1997.svg", currentMapZoomRegion]
       }

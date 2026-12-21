@@ -1799,11 +1799,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1960,FL,Martin,Byrd,southern democrat,0,6365
 11/8/1960,FL,Martin,Faubus,independent,0,6365
 11/8/1960,FL,Martin,Other,other,0,6365
-11/8/1960,FL,Miami-Dade,Kennedy,democrat,183114,317620
-11/8/1960,FL,Miami-Dade,Nixon,republican,134506,317620
-11/8/1960,FL,Miami-Dade,Byrd,southern democrat,0,317620
-11/8/1960,FL,Miami-Dade,Faubus,independent,0,317620
-11/8/1960,FL,Miami-Dade,Other,other,0,317620
+11/8/1960,FL,Dade,Kennedy,democrat,183114,317620
+11/8/1960,FL,Dade,Nixon,republican,134506,317620
+11/8/1960,FL,Dade,Byrd,southern democrat,0,317620
+11/8/1960,FL,Dade,Faubus,independent,0,317620
+11/8/1960,FL,Dade,Other,other,0,317620
 11/8/1960,FL,Monroe,Kennedy,democrat,6972,10388
 11/8/1960,FL,Monroe,Nixon,republican,3416,10388
 11/8/1960,FL,Monroe,Byrd,southern democrat,0,10388
@@ -14289,11 +14289,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1960,VA,Greensville,Byrd,southern democrat,0,2766
 11/8/1960,VA,Greensville,Faubus,independent,0,2766
 11/8/1960,VA,Greensville,Other,other,33,2766
-11/8/1960,VA,Halifax,Kennedy,democrat,3153,5795
-11/8/1960,VA,Halifax,Nixon,republican,2591,5795
+11/8/1960,VA,Halifax,Kennedy,democrat,2676,5795
+11/8/1960,VA,Halifax,Nixon,republican,1784,5795
 11/8/1960,VA,Halifax,Byrd,southern democrat,0,5795
 11/8/1960,VA,Halifax,Faubus,independent,0,5795
-11/8/1960,VA,Halifax,Other,other,51,5795
+11/8/1960,VA,Halifax,Other,other,48,5795
 11/8/1960,VA,Hampton,Kennedy,democrat,7133,14808
 11/8/1960,VA,Hampton,Nixon,republican,7623,14808
 11/8/1960,VA,Hampton,Byrd,southern democrat,0,14808
@@ -14594,6 +14594,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1960,VA,Smyth,Byrd,southern democrat,0,7138
 11/8/1960,VA,Smyth,Faubus,independent,0,7138
 11/8/1960,VA,Smyth,Other,other,18,7138
+11/8/1960,VA,South_Boston,Kennedy,democrat,477,1287
+11/8/1960,VA,South_Boston,Nixon,republican,807,1287
+11/8/1960,VA,South_Boston,Byrd,southern democrat,0,1287
+11/8/1960,VA,South_Boston,Faubus,independent,0,1287
+11/8/1960,VA,South_Boston,Other,other,3,1287
 11/8/1960,VA,Southampton,Kennedy,democrat,2804,4125
 11/8/1960,VA,Southampton,Nixon,republican,1263,4125
 11/8/1960,VA,Southampton,Byrd,southern democrat,0,4125
@@ -17140,10 +17145,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1964,FL,Martin,Goldwater,republican,4292,7913
 11/3/1964,FL,Martin,Unpledged Electors,independent,0,7913
 11/3/1964,FL,Martin,Other,other,0,7913
-11/3/1964,FL,Miami-Dade,Johnson,democrat,208941,326421
-11/3/1964,FL,Miami-Dade,Goldwater,republican,117480,326421
-11/3/1964,FL,Miami-Dade,Unpledged Electors,independent,0,326421
-11/3/1964,FL,Miami-Dade,Other,other,0,326421
+11/3/1964,FL,Dade,Johnson,democrat,208941,326421
+11/3/1964,FL,Dade,Goldwater,republican,117480,326421
+11/3/1964,FL,Dade,Unpledged Electors,independent,0,326421
+11/3/1964,FL,Dade,Other,other,0,326421
 11/3/1964,FL,Monroe,Johnson,democrat,8936,13778
 11/3/1964,FL,Monroe,Goldwater,republican,4842,13778
 11/3/1964,FL,Monroe,Unpledged Electors,independent,0,13778
@@ -27132,10 +27137,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1964,VA,Greensville,Goldwater,republican,2245,4519
 11/3/1964,VA,Greensville,Unpledged Electors,independent,0,4519
 11/3/1964,VA,Greensville,Other,other,12,4519
-11/3/1964,VA,Halifax,Johnson,democrat,2834,7987
-11/3/1964,VA,Halifax,Goldwater,republican,5134,7987
+11/3/1964,VA,Halifax,Johnson,democrat,2198,7987
+11/3/1964,VA,Halifax,Goldwater,republican,3928,7987
 11/3/1964,VA,Halifax,Unpledged Electors,independent,0,7987
-11/3/1964,VA,Halifax,Other,other,19,7987
+11/3/1964,VA,Halifax,Other,other,18,7987
 11/3/1964,VA,Hampton,Johnson,democrat,13542,22288
 11/3/1964,VA,Hampton,Goldwater,republican,8731,22288
 11/3/1964,VA,Hampton,Unpledged Electors,independent,0,22288
@@ -27376,6 +27381,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1964,VA,Smyth,Goldwater,republican,3830,7952
 11/3/1964,VA,Smyth,Unpledged Electors,independent,0,7952
 11/3/1964,VA,Smyth,Other,other,9,7952
+11/3/1964,VA,South_Boston,Johnson,democrat,636,1843
+11/3/1964,VA,South_Boston,Goldwater,republican,1206,1843
+11/3/1964,VA,South_Boston,Unpledged Electors,independent,0,1843
+11/3/1964,VA,South_Boston,Other,other,1,1843
 11/3/1964,VA,Southampton,Johnson,democrat,2566,4090
 11/3/1964,VA,Southampton,Goldwater,republican,1520,4090
 11/3/1964,VA,Southampton,Unpledged Electors,independent,0,4090
@@ -29701,10 +29710,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1968,FL,Martin,Nixon,republican,5179,10230
 11/5/1968,FL,Martin,Wallace,independent,2471,10230
 11/5/1968,FL,Martin,Other,other,0,10230
-11/5/1968,FL,Miami-Dade,Humphrey,democrat,176689,365302
-11/5/1968,FL,Miami-Dade,Nixon,republican,135222,365302
-11/5/1968,FL,Miami-Dade,Wallace,independent,53391,365302
-11/5/1968,FL,Miami-Dade,Other,other,0,365302
+11/5/1968,FL,Dade,Humphrey,democrat,176689,365302
+11/5/1968,FL,Dade,Nixon,republican,135222,365302
+11/5/1968,FL,Dade,Wallace,independent,53391,365302
+11/5/1968,FL,Dade,Other,other,0,365302
 11/5/1968,FL,Monroe,Humphrey,democrat,5534,14899
 11/5/1968,FL,Monroe,Nixon,republican,5094,14899
 11/5/1968,FL,Monroe,Wallace,independent,4271,14899
@@ -39697,10 +39706,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1968,VA,Greensville,Nixon,republican,529,3165
 11/5/1968,VA,Greensville,Wallace,independent,1256,3165
 11/5/1968,VA,Greensville,Other,other,13,3165
-11/5/1968,VA,Halifax,Humphrey,democrat,2819,11689
-11/5/1968,VA,Halifax,Nixon,republican,3932,11689
-11/5/1968,VA,Halifax,Wallace,independent,4897,11689
-11/5/1968,VA,Halifax,Other,other,41,11689
+11/5/1968,VA,Halifax,Humphrey,democrat,2199,9102
+11/5/1968,VA,Halifax,Nixon,republican,2634,9102
+11/5/1968,VA,Halifax,Wallace,independent,4235,9102
+11/5/1968,VA,Halifax,Other,other,34,9102
 11/5/1968,VA,Hampton,Humphrey,democrat,11308,32606
 11/5/1968,VA,Hampton,Nixon,republican,10532,32606
 11/5/1968,VA,Hampton,Wallace,independent,10690,32606
@@ -39941,6 +39950,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1968,VA,Smyth,Nixon,republican,5297,9751
 11/5/1968,VA,Smyth,Wallace,independent,1808,9751
 11/5/1968,VA,Smyth,Other,other,15,9751
+11/5/1968,VA,South_Boston,Humphrey,democrat,620,2587
+11/5/1968,VA,South_Boston,Nixon,republican,1298,2587
+11/5/1968,VA,South_Boston,Wallace,independent,662,2587
+11/5/1968,VA,South_Boston,Other,other,7,2587
 11/5/1968,VA,Southampton,Humphrey,democrat,1803,5262
 11/5/1968,VA,Southampton,Nixon,republican,1376,5262
 11/5/1968,VA,Southampton,Wallace,independent,2070,5262
@@ -42266,10 +42279,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/7/1972,FL,Martin,Nixon,republican,11296,14330
 11/7/1972,FL,Martin,Schmitz,independent,0,14330
 11/7/1972,FL,Martin,Other,other,88,14330
-11/7/1972,FL,Miami-Dade,McGovern,democrat,177693,435763
-11/7/1972,FL,Miami-Dade,Nixon,republican,256529,435763
-11/7/1972,FL,Miami-Dade,Schmitz,independent,0,435763
-11/7/1972,FL,Miami-Dade,Other,other,1541,435763
+11/7/1972,FL,Dade,McGovern,democrat,177693,435763
+11/7/1972,FL,Dade,Nixon,republican,256529,435763
+11/7/1972,FL,Dade,Schmitz,independent,0,435763
+11/7/1972,FL,Dade,Other,other,1541,435763
 11/7/1972,FL,Monroe,McGovern,democrat,4469,16193
 11/7/1972,FL,Monroe,Nixon,republican,11688,16193
 11/7/1972,FL,Monroe,Schmitz,independent,0,16193
@@ -52262,10 +52275,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/7/1972,VA,Greensville,Nixon,republican,1608,2869
 11/7/1972,VA,Greensville,Schmitz,independent,46,2869
 11/7/1972,VA,Greensville,Other,other,18,2869
-11/7/1972,VA,Halifax,McGovern,democrat,3093,10564
-11/7/1972,VA,Halifax,Nixon,republican,7334,10564
-11/7/1972,VA,Halifax,Schmitz,independent,84,10564
-11/7/1972,VA,Halifax,Other,other,53,10564
+11/7/1972,VA,Halifax,McGovern,democrat,2384,7959
+11/7/1972,VA,Halifax,Nixon,republican,5469,7959
+11/7/1972,VA,Halifax,Schmitz,independent,77,7959
+11/7/1972,VA,Halifax,Other,other,29,7959
 11/7/1972,VA,Hampton,McGovern,democrat,10648,33435
 11/7/1972,VA,Hampton,Nixon,republican,21897,33435
 11/7/1972,VA,Hampton,Schmitz,independent,479,33435
@@ -52506,6 +52519,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/7/1972,VA,Smyth,Nixon,republican,6409,8868
 11/7/1972,VA,Smyth,Schmitz,independent,82,8868
 11/7/1972,VA,Smyth,Other,other,97,8868
+11/7/1972,VA,South_Boston,McGovern,democrat,709,2605
+11/7/1972,VA,South_Boston,Nixon,republican,1865,2605
+11/7/1972,VA,South_Boston,Schmitz,independent,7,2605
+11/7/1972,VA,South_Boston,Other,other,24,2605
 11/7/1972,VA,Southampton,McGovern,democrat,1498,4807
 11/7/1972,VA,Southampton,Nixon,republican,3225,4807
 11/7/1972,VA,Southampton,Schmitz,independent,66,4807
@@ -54832,10 +54849,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/2/1976,FL,Martin,Ford,republican,11682,20756
 11/2/1976,FL,Martin,McCarthy,independent,117,20756
 11/2/1976,FL,Martin,MacBride,libertarian,0,20756
-11/2/1976,FL,Miami-Dade,Carter,democrat,303047,521921
-11/2/1976,FL,Miami-Dade,Ford,republican,211148,521921
-11/2/1976,FL,Miami-Dade,McCarthy,independent,5162,521921
-11/2/1976,FL,Miami-Dade,MacBride,libertarian,0,521921
+11/2/1976,FL,Dade,Carter,democrat,303047,521921
+11/2/1976,FL,Dade,Ford,republican,211148,521921
+11/2/1976,FL,Dade,McCarthy,independent,5162,521921
+11/2/1976,FL,Dade,MacBride,libertarian,0,521921
 11/2/1976,FL,Monroe,Carter,democrat,11079,19757
 11/2/1976,FL,Monroe,Ford,republican,8232,19757
 11/2/1976,FL,Monroe,McCarthy,independent,287,19757
@@ -64857,10 +64874,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/2/1976,VA,Greensville,Ford,republican,1137,3646
 11/2/1976,VA,Greensville,McCarthy,independent,0,3646
 11/2/1976,VA,Greensville,MacBride,libertarian,0,3646
-11/2/1976,VA,Halifax,Carter,democrat,5353,11135
-11/2/1976,VA,Halifax,Ford,republican,5434,11135
-11/2/1976,VA,Halifax,Other,other,348,11135
-11/2/1976,VA,Halifax,MacBride,libertarian,0,11135
+11/2/1976,VA,Halifax,Carter,democrat,4352,11135
+11/2/1976,VA,Halifax,Ford,republican,4045,11135
+11/2/1976,VA,Halifax,Other,other,281,11135
+11/2/1976,VA,Halifax,MacBride,libertarian,19,11135
 11/2/1976,VA,Hampton,Carter,democrat,19202,36228
 11/2/1976,VA,Hampton,Ford,republican,15201,36228
 11/2/1976,VA,Hampton,Other,other,1825,36228
@@ -65101,6 +65118,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/2/1976,VA,Smyth,Ford,republican,5032,10641
 11/2/1976,VA,Smyth,Other,other,363,10641
 11/2/1976,VA,Smyth,MacBride,libertarian,0,10641
+11/2/1976,VA,South_Boston,Carter,democrat,1001,2438
+11/2/1976,VA,South_Boston,Ford,republican,1389,2438
+11/2/1976,VA,South_Boston,Other,other,36,2438
+11/2/1976,VA,South_Boston,MacBride,libertarian,12,2438
 11/2/1976,VA,Southampton,Carter,democrat,3399,5889
 11/2/1976,VA,Southampton,Ford,republican,2366,5889
 11/2/1976,VA,Southampton,McCarthy,independent,0,5889
@@ -67434,10 +67455,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/4/1980,FL,Martin,Reagan,republican,20521,30154
 11/4/1980,FL,Martin,Anderson,independent,1321,30154
 11/4/1980,FL,Martin,Clark,libertarian,224,30154
-11/4/1980,FL,Miami-Dade,Carter,democrat,210868,524905
-11/4/1980,FL,Miami-Dade,Reagan,republican,265888,524905
-11/4/1980,FL,Miami-Dade,Anderson,independent,44799,524905
-11/4/1980,FL,Miami-Dade,Clark,libertarian,3277,524905
+11/4/1980,FL,Dade,Carter,democrat,210868,524905
+11/4/1980,FL,Dade,Reagan,republican,265888,524905
+11/4/1980,FL,Dade,Anderson,independent,44799,524905
+11/4/1980,FL,Dade,Clark,libertarian,3277,524905
 11/4/1980,FL,Monroe,Carter,democrat,7920,21806
 11/4/1980,FL,Monroe,Reagan,republican,11644,21806
 11/4/1980,FL,Monroe,Anderson,independent,1932,21806
@@ -77433,10 +77454,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/4/1980,VA,Greensville,Reagan,republican,1583,3800
 11/4/1980,VA,Greensville,Anderson,independent,39,3800
 11/4/1980,VA,Greensville,Clark,libertarian,12,3800
-11/4/1980,VA,Halifax,Carter,democrat,5499,12485
-11/4/1980,VA,Halifax,Reagan,republican,6703,12485
-11/4/1980,VA,Halifax,Anderson,independent,176,12485
-11/4/1980,VA,Halifax,Clark,libertarian,36,12485
+11/4/1980,VA,Halifax,Carter,democrat,4528,9836
+11/4/1980,VA,Halifax,Reagan,republican,5088,9836
+11/4/1980,VA,Halifax,Anderson,independent,125,9836
+11/4/1980,VA,Halifax,Clark,libertarian,30,9836
 11/4/1980,VA,Hampton,Carter,democrat,18517,37765
 11/4/1980,VA,Hampton,Reagan,republican,17023,37765
 11/4/1980,VA,Hampton,Anderson,independent,1598,37765
@@ -77677,6 +77698,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/4/1980,VA,Smyth,Reagan,republican,6033,11861
 11/4/1980,VA,Smyth,Anderson,independent,224,11861
 11/4/1980,VA,Smyth,Clark,libertarian,64,11861
+11/4/1980,VA,South_Boston,Carter,democrat,971,2649
+11/4/1980,VA,South_Boston,Reagan,republican,1615,2649
+11/4/1980,VA,South_Boston,Anderson,independent,51,2649
+11/4/1980,VA,South_Boston,Clark,libertarian,6,2649
 11/4/1980,VA,Southampton,Carter,democrat,3347,6587
 11/4/1980,VA,Southampton,Reagan,republican,2997,6587
 11/4/1980,VA,Southampton,Anderson,independent,163,6587
@@ -80002,10 +80027,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1984,FL,Martin,Reagan,republican,28900,37887
 11/6/1984,FL,Martin,Bergland,libertarian,0,37887
 11/6/1984,FL,Martin,Other,other,9,37887
-11/6/1984,FL,Miami-Dade,Mondale,democrat,223863,548312
-11/6/1984,FL,Miami-Dade,Reagan,republican,324414,548312
-11/6/1984,FL,Miami-Dade,Bergland,libertarian,0,548312
-11/6/1984,FL,Miami-Dade,Other,other,35,548312
+11/6/1984,FL,Dade,Mondale,democrat,223863,548312
+11/6/1984,FL,Dade,Reagan,republican,324414,548312
+11/6/1984,FL,Dade,Bergland,libertarian,0,548312
+11/6/1984,FL,Dade,Other,other,35,548312
 11/6/1984,FL,Monroe,Mondale,democrat,7774,24115
 11/6/1984,FL,Monroe,Reagan,republican,16332,24115
 11/6/1984,FL,Monroe,Bergland,libertarian,0,24115
@@ -89998,10 +90023,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1984,VA,Greensville,Reagan,republican,2304,4772
 11/6/1984,VA,Greensville,Bergland,libertarian,0,4772
 11/6/1984,VA,Greensville,Other,other,116,4772
-11/6/1984,VA,Halifax,Mondale,democrat,5205,13996
-11/6/1984,VA,Halifax,Reagan,republican,8625,13996
-11/6/1984,VA,Halifax,Bergland,libertarian,0,13996
-11/6/1984,VA,Halifax,Other,other,166,13996
+11/6/1984,VA,Halifax,Mondale,democrat,4231,11103
+11/6/1984,VA,Halifax,Reagan,republican,6726,11103
+11/6/1984,VA,Halifax,Bergland,libertarian,0,11103
+11/6/1984,VA,Halifax,Other,other,146,11103
 11/6/1984,VA,Hampton,Mondale,democrat,18180,44068
 11/6/1984,VA,Hampton,Reagan,republican,25537,44068
 11/6/1984,VA,Hampton,Bergland,libertarian,0,44068
@@ -90242,6 +90267,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1984,VA,Smyth,Reagan,republican,8593,12811
 11/6/1984,VA,Smyth,Bergland,libertarian,0,12811
 11/6/1984,VA,Smyth,Other,other,116,12811
+11/6/1984,VA,South_Boston,Mondale,democrat,974,2893
+11/6/1984,VA,South_Boston,Reagan,republican,1899,2893
+11/6/1984,VA,South_Boston,Bergland,libertarian,0,2893
+11/6/1984,VA,South_Boston,Other,other,20,2893
 11/6/1984,VA,Southampton,Mondale,democrat,3300,8051
 11/6/1984,VA,Southampton,Reagan,republican,4669,8051
 11/6/1984,VA,Southampton,Bergland,libertarian,0,8051
@@ -99227,9 +99256,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1988,FL,Martin,Bush,republican,31279,43083
 11/8/1988,FL,Martin,Dukakis,democrat,11488,43083
 11/8/1988,FL,Martin,Other,other,316,43083
-11/8/1988,FL,Miami-Dade,Bush,republican,270937,490265
-11/8/1988,FL,Miami-Dade,Dukakis,democrat,216970,490265
-11/8/1988,FL,Miami-Dade,Other,other,2358,490265
+11/8/1988,FL,Dade,Bush,republican,270937,490265
+11/8/1988,FL,Dade,Dukakis,democrat,216970,490265
+11/8/1988,FL,Dade,Other,other,2358,490265
 11/8/1988,FL,Monroe,Bush,republican,15928,26405
 11/8/1988,FL,Monroe,Dukakis,democrat,10157,26405
 11/8/1988,FL,Monroe,Other,other,320,26405
@@ -101969,9 +101998,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1992,FL,Martin,Bush,republican,24800,53184
 11/3/1992,FL,Martin,Clinton,democrat,14802,53184
 11/3/1992,FL,Martin,Perot,reform,13442,53184
-11/3/1992,FL,Miami-Dade,Bush,republican,235313,544843
-11/3/1992,FL,Miami-Dade,Clinton,democrat,254609,544843
-11/3/1992,FL,Miami-Dade,Perot,reform,54003,544843
+11/3/1992,FL,Dade,Bush,republican,235313,544843
+11/3/1992,FL,Dade,Clinton,democrat,254609,544843
+11/3/1992,FL,Dade,Perot,reform,54003,544843
 11/3/1992,FL,Monroe,Bush,republican,9898,28789
 11/3/1992,FL,Monroe,Clinton,democrat,10450,28789
 11/3/1992,FL,Monroe,Perot,reform,8314,28789
@@ -112145,9 +112174,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1996,FL,Martin,Clinton,democrat,20855,54656
 11/5/1996,FL,Martin,Dole,republican,28522,54656
 11/5/1996,FL,Martin,Perot,reform,5005,54656
-11/5/1996,FL,Miami-Dade,Clinton,democrat,317555,553782
-11/5/1996,FL,Miami-Dade,Dole,republican,209740,553782
-11/5/1996,FL,Miami-Dade,Perot,reform,24729,553782
+11/5/1996,FL,Dade,Clinton,democrat,317555,553782
+11/5/1996,FL,Dade,Dole,republican,209740,553782
+11/5/1996,FL,Dade,Perot,reform,24729,553782
 11/5/1996,FL,Monroe,Clinton,democrat,15251,32544
 11/5/1996,FL,Monroe,Dole,republican,12076,32544
 11/5/1996,FL,Monroe,Perot,reform,4824,32544
