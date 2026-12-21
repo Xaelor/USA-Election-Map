@@ -86246,12 +86246,12 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1912,NM,De_Baca,Debs,independent,96,1662
 11/5/1912,NM,De_Baca,Chafin,independent,0,1662
 11/5/1912,NM,De_Baca,Other,other,0,1662
-11/5/1912,NM,Dona_Ana,Wilson,democrat,895,2064
-11/5/1912,NM,Dona_Ana,Taft,republican,912,2064
-11/5/1912,NM,Dona_Ana,Roosevelt,independent,241,2064
-11/5/1912,NM,Dona_Ana,Debs,independent,16,2064
-11/5/1912,NM,Dona_Ana,Chafin,independent,0,2064
-11/5/1912,NM,Dona_Ana,Other,other,0,2064
+11/5/1912,NM,Doña_Ana,Wilson,democrat,895,2064
+11/5/1912,NM,Doña_Ana,Taft,republican,912,2064
+11/5/1912,NM,Doña_Ana,Roosevelt,independent,241,2064
+11/5/1912,NM,Doña_Ana,Debs,independent,16,2064
+11/5/1912,NM,Doña_Ana,Chafin,independent,0,2064
+11/5/1912,NM,Doña_Ana,Other,other,0,2064
 11/5/1912,NM,Eddy,Wilson,democrat,936,1618
 11/5/1912,NM,Eddy,Taft,republican,145,1618
 11/5/1912,NM,Eddy,Roosevelt,independent,371,1618
@@ -102981,11 +102981,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/7/1916,NM,De_Baca,Benson,independent,323,1855
 11/7/1916,NM,De_Baca,No Candidate,independent,0,1855
 11/7/1916,NM,De_Baca,Other,other,2,1855
-11/7/1916,NM,Dona_Ana,Wilson,democrat,1172,2275
-11/7/1916,NM,Dona_Ana,Hughes,republican,1067,2275
-11/7/1916,NM,Dona_Ana,Benson,independent,36,2275
-11/7/1916,NM,Dona_Ana,No Candidate,independent,0,2275
-11/7/1916,NM,Dona_Ana,Other,other,0,2275
+11/7/1916,NM,Doña_Ana,Wilson,democrat,1172,2275
+11/7/1916,NM,Doña_Ana,Hughes,republican,1067,2275
+11/7/1916,NM,Doña_Ana,Benson,independent,36,2275
+11/7/1916,NM,Doña_Ana,No Candidate,independent,0,2275
+11/7/1916,NM,Doña_Ana,Other,other,0,2275
 11/7/1916,NM,Eddy,Wilson,democrat,1402,1932
 11/7/1916,NM,Eddy,Hughes,republican,425,1932
 11/7/1916,NM,Eddy,Benson,independent,99,1932
@@ -118492,11 +118492,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/2/1920,NM,De_Baca,Debs,independent,0,1121
 11/2/1920,NM,De_Baca,Ferguson,independent,0,1121
 11/2/1920,NM,De_Baca,Other,other,16,1121
-11/2/1920,NM,Dona_Ana,Cox,democrat,1318,3964
-11/2/1920,NM,Dona_Ana,Eisenhower,republican,2627,3964
-11/2/1920,NM,Dona_Ana,Debs,independent,0,3964
-11/2/1920,NM,Dona_Ana,Ferguson,independent,0,3964
-11/2/1920,NM,Dona_Ana,Other,other,19,3964
+11/2/1920,NM,Doña_Ana,Cox,democrat,1318,3964
+11/2/1920,NM,Doña_Ana,Eisenhower,republican,2627,3964
+11/2/1920,NM,Doña_Ana,Debs,independent,0,3964
+11/2/1920,NM,Doña_Ana,Ferguson,independent,0,3964
+11/2/1920,NM,Doña_Ana,Other,other,19,3964
 11/2/1920,NM,Eddy,Cox,democrat,1611,2624
 11/2/1920,NM,Eddy,Eisenhower,republican,982,2624
 11/2/1920,NM,Eddy,Debs,independent,0,2624
@@ -132111,10 +132111,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/4/1924,NM,De_Baca,Coolidge,republican,270,930
 11/4/1924,NM,De_Baca,La Follette,independent,86,930
 11/4/1924,NM,De_Baca,Other,other,0,930
-11/4/1924,NM,Dona_Ana,Davis,democrat,1775,4819
-11/4/1924,NM,Dona_Ana,Coolidge,republican,2823,4819
-11/4/1924,NM,Dona_Ana,La Follette,independent,221,4819
-11/4/1924,NM,Dona_Ana,Other,other,0,4819
+11/4/1924,NM,Doña_Ana,Davis,democrat,1775,4819
+11/4/1924,NM,Doña_Ana,Coolidge,republican,2823,4819
+11/4/1924,NM,Doña_Ana,La Follette,independent,221,4819
+11/4/1924,NM,Doña_Ana,Other,other,0,4819
 11/4/1924,NM,Eddy,Davis,democrat,1524,2320
 11/4/1924,NM,Eddy,Coolidge,republican,658,2320
 11/4/1924,NM,Eddy,La Follette,independent,138,2320
@@ -142633,9 +142633,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1928,NM,De_Baca,Smith,democrat,514,991
 11/6/1928,NM,De_Baca,Hoover,republican,474,991
 11/6/1928,NM,De_Baca,Other,other,3,991
-11/6/1928,NM,Dona_Ana,Smith,democrat,2169,5318
-11/6/1928,NM,Dona_Ana,Hoover,republican,3141,5318
-11/6/1928,NM,Dona_Ana,Other,other,8,5318
+11/6/1928,NM,Doña_Ana,Smith,democrat,2169,5318
+11/6/1928,NM,Doña_Ana,Hoover,republican,3141,5318
+11/6/1928,NM,Doña_Ana,Other,other,8,5318
 11/6/1928,NM,Eddy,Smith,democrat,1212,2833
 11/6/1928,NM,Eddy,Hoover,republican,1618,2833
 11/6/1928,NM,Eddy,Other,other,3,2833
@@ -153855,10 +153855,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/8/1932,NM,De_Baca,Hoover,republican,264,1305
 11/8/1932,NM,De_Baca,Thomas,independent,13,1305
 11/8/1932,NM,De_Baca,Other,other,5,1305
-11/8/1932,NM,Dona_Ana,Roosevelt,democrat,5133,7595
-11/8/1932,NM,Dona_Ana,Hoover,republican,2354,7595
-11/8/1932,NM,Dona_Ana,Thomas,independent,104,7595
-11/8/1932,NM,Dona_Ana,Other,other,4,7595
+11/8/1932,NM,Doña_Ana,Roosevelt,democrat,5133,7595
+11/8/1932,NM,Doña_Ana,Hoover,republican,2354,7595
+11/8/1932,NM,Doña_Ana,Thomas,independent,104,7595
+11/8/1932,NM,Doña_Ana,Other,other,4,7595
 11/8/1932,NM,Eddy,Roosevelt,democrat,3565,4459
 11/8/1932,NM,Eddy,Hoover,republican,818,4459
 11/8/1932,NM,Eddy,Thomas,independent,69,4459
@@ -166280,10 +166280,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/3/1936,NM,De_Baca,Landon,republican,444,1460
 11/3/1936,NM,De_Baca,Lemke,independent,1,1460
 11/3/1936,NM,De_Baca,Other,other,5,1460
-11/3/1936,NM,Dona_Ana,Roosevelt,democrat,5544,8102
-11/3/1936,NM,Dona_Ana,Landon,republican,2494,8102
-11/3/1936,NM,Dona_Ana,Lemke,independent,41,8102
-11/3/1936,NM,Dona_Ana,Other,other,23,8102
+11/3/1936,NM,Doña_Ana,Roosevelt,democrat,5544,8102
+11/3/1936,NM,Doña_Ana,Landon,republican,2494,8102
+11/3/1936,NM,Doña_Ana,Lemke,independent,41,8102
+11/3/1936,NM,Doña_Ana,Other,other,23,8102
 11/3/1936,NM,Eddy,Roosevelt,democrat,4349,5425
 11/3/1936,NM,Eddy,Landon,republican,1027,5425
 11/3/1936,NM,Eddy,Lemke,independent,29,5425
@@ -176802,9 +176802,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/5/1940,NM,De_Baca,Roosevelt,democrat,970,1449
 11/5/1940,NM,De_Baca,Willkie,republican,479,1449
 11/5/1940,NM,De_Baca,Other,other,0,1449
-11/5/1940,NM,Dona_Ana,Roosevelt,democrat,5208,8936
-11/5/1940,NM,Dona_Ana,Willkie,republican,3720,8936
-11/5/1940,NM,Dona_Ana,Other,other,8,8936
+11/5/1940,NM,Doña_Ana,Roosevelt,democrat,5208,8936
+11/5/1940,NM,Doña_Ana,Willkie,republican,3720,8936
+11/5/1940,NM,Doña_Ana,Other,other,8,8936
 11/5/1940,NM,Eddy,Roosevelt,democrat,4968,6604
 11/5/1940,NM,Eddy,Willkie,republican,1625,6604
 11/5/1940,NM,Eddy,Other,other,11,6604
@@ -188023,10 +188023,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/7/1944,NM,De_Baca,Dewey,republican,554,1216
 11/7/1944,NM,De_Baca,Texas Regulars,southern democrat,0,1216
 11/7/1944,NM,De_Baca,Other,other,2,1216
-11/7/1944,NM,Dona_Ana,Roosevelt,democrat,4172,7327
-11/7/1944,NM,Dona_Ana,Dewey,republican,3149,7327
-11/7/1944,NM,Dona_Ana,Texas Regulars,southern democrat,0,7327
-11/7/1944,NM,Dona_Ana,Other,other,6,7327
+11/7/1944,NM,Doña_Ana,Roosevelt,democrat,4172,7327
+11/7/1944,NM,Doña_Ana,Dewey,republican,3149,7327
+11/7/1944,NM,Doña_Ana,Texas Regulars,southern democrat,0,7327
+11/7/1944,NM,Doña_Ana,Other,other,6,7327
 11/7/1944,NM,Eddy,Roosevelt,democrat,5228,7327
 11/7/1944,NM,Eddy,Dewey,republican,2083,7327
 11/7/1944,NM,Eddy,Texas Regulars,southern democrat,0,7327
@@ -202350,11 +202350,11 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/2/1948,NM,De_Baca,Thurmond,southern democrat,0,1131
 11/2/1948,NM,De_Baca,Wallace,independent,2,1131
 11/2/1948,NM,De_Baca,Other,other,1,1131
-11/2/1948,NM,Dona_Ana,Truman,democrat,5116,8593
-11/2/1948,NM,Dona_Ana,Dewey,republican,3440,8593
-11/2/1948,NM,Dona_Ana,Thurmond,southern democrat,0,8593
-11/2/1948,NM,Dona_Ana,Wallace,independent,32,8593
-11/2/1948,NM,Dona_Ana,Other,other,5,8593
+11/2/1948,NM,Doña_Ana,Truman,democrat,5116,8593
+11/2/1948,NM,Doña_Ana,Dewey,republican,3440,8593
+11/2/1948,NM,Doña_Ana,Thurmond,southern democrat,0,8593
+11/2/1948,NM,Doña_Ana,Wallace,independent,32,8593
+11/2/1948,NM,Doña_Ana,Other,other,5,8593
 11/2/1948,NM,Eddy,Truman,democrat,7593,10021
 11/2/1948,NM,Eddy,Dewey,republican,2305,10021
 11/2/1948,NM,Eddy,Thurmond,southern democrat,0,10021
@@ -214077,9 +214077,9 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/4/1952,NM,De_Baca,Stevenson,democrat,591,1376
 11/4/1952,NM,De_Baca,Eisenhower,republican,782,1376
 11/4/1952,NM,De_Baca,Other,other,3,1376
-11/4/1952,NM,Dona_Ana,Stevenson,democrat,4556,10478
-11/4/1952,NM,Dona_Ana,Eisenhower,republican,5902,10478
-11/4/1952,NM,Dona_Ana,Other,other,20,10478
+11/4/1952,NM,Doña_Ana,Stevenson,democrat,4556,10478
+11/4/1952,NM,Doña_Ana,Eisenhower,republican,5902,10478
+11/4/1952,NM,Doña_Ana,Other,other,20,10478
 11/4/1952,NM,Eddy,Stevenson,democrat,7495,13591
 11/4/1952,NM,Eddy,Eisenhower,republican,6041,13591
 11/4/1952,NM,Eddy,Other,other,55,13591
@@ -225298,10 +225298,10 @@ date,state,county,candidate,party,candidatevotes,totalvotes
 11/6/1956,NM,De_Baca,Eisenhower,republican,779,1313
 11/6/1956,NM,De_Baca,Andrews,southern democrat,3,1313
 11/6/1956,NM,De_Baca,Other,other,3,1313
-11/6/1956,NM,Dona_Ana,Stevenson,democrat,4918,11991
-11/6/1956,NM,Dona_Ana,Eisenhower,republican,7025,11991
-11/6/1956,NM,Dona_Ana,Andrews,southern democrat,25,11991
-11/6/1956,NM,Dona_Ana,Other,other,23,11991
+11/6/1956,NM,Doña_Ana,Stevenson,democrat,4918,11991
+11/6/1956,NM,Doña_Ana,Eisenhower,republican,7025,11991
+11/6/1956,NM,Doña_Ana,Andrews,southern democrat,25,11991
+11/6/1956,NM,Doña_Ana,Other,other,23,11991
 11/6/1956,NM,Eddy,Stevenson,democrat,7920,14718
 11/6/1956,NM,Eddy,Eisenhower,republican,6691,14718
 11/6/1956,NM,Eddy,Andrews,southern democrat,62,14718
