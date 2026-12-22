@@ -6985,9 +6985,9 @@ date,state,county,special,runoff,offyear,candidate,party,ballotparty,candidatevo
 11/3/2020,NM,De_Baca,FALSE,FALSE,FALSE,Lujan,democratic,democratic,228,903
 11/3/2020,NM,De_Baca,FALSE,FALSE,FALSE,Ronchetti,republican,republican,653,903
 11/3/2020,NM,De_Baca,FALSE,FALSE,FALSE,Walsh,libertarian,libertarian,22,903
-11/3/2020,NM,Dona_Ana,FALSE,FALSE,FALSE,Lujan,democratic,democratic,46920,81506
-11/3/2020,NM,Dona_Ana,FALSE,FALSE,FALSE,Ronchetti,republican,republican,31697,81506
-11/3/2020,NM,Dona_Ana,FALSE,FALSE,FALSE,Walsh,libertarian,libertarian,2889,81506
+11/3/2020,NM,Doña_Ana,FALSE,FALSE,FALSE,Lujan,democratic,democratic,46920,81506
+11/3/2020,NM,Doña_Ana,FALSE,FALSE,FALSE,Ronchetti,republican,republican,31697,81506
+11/3/2020,NM,Doña_Ana,FALSE,FALSE,FALSE,Walsh,libertarian,libertarian,2889,81506
 11/3/2020,NM,Eddy,FALSE,FALSE,FALSE,Lujan,democratic,democratic,5301,22843
 11/3/2020,NM,Eddy,FALSE,FALSE,FALSE,Ronchetti,republican,republican,17079,22843
 11/3/2020,NM,Eddy,FALSE,FALSE,FALSE,Walsh,libertarian,libertarian,463,22843
@@ -20114,8 +20114,8 @@ date,state,county,special,runoff,offyear,candidate,party,ballotparty,candidatevo
 11/5/2024,NM,Curry,FALSE,FALSE,FALSE,Domenici,republican,republican,10176,14708
 11/5/2024,NM,De_Baca,FALSE,FALSE,FALSE,Heinrich,democratic,democratic,268,853
 11/5/2024,NM,De_Baca,FALSE,FALSE,FALSE,Domenici,republican,republican,585,853
-11/5/2024,NM,Dona_Ana,FALSE,FALSE,FALSE,Heinrich,democratic,democratic,46715,83070
-11/5/2024,NM,Dona_Ana,FALSE,FALSE,FALSE,Domenici,republican,republican,36355,83070
+11/5/2024,NM,Doña_Ana,FALSE,FALSE,FALSE,Heinrich,democratic,democratic,46715,83070
+11/5/2024,NM,Doña_Ana,FALSE,FALSE,FALSE,Domenici,republican,republican,36355,83070
 11/5/2024,NM,Eddy,FALSE,FALSE,FALSE,Heinrich,democratic,democratic,5979,22754
 11/5/2024,NM,Eddy,FALSE,FALSE,FALSE,Domenici,republican,republican,16775,22754
 11/5/2024,NM,Grant,FALSE,FALSE,FALSE,Heinrich,democratic,democratic,7800,13933
