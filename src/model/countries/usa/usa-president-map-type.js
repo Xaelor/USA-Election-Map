@@ -1796,82 +1796,15 @@ const USAPresidentMapType = new MapType(
       return voteSplitMapDateData
     }
 
-    const countyViewingDataFunction = async (organizedCountyData) => {
-      let stateCandidateData = {}
-      let stateTotalVotes = {}
-
-      for (let state in organizedCountyData)
-      {
-        let {mapDateData, candidateNameData} = stateCountyVoteshareFilterFunction(state, organizedCountyData[state], null, null, countyColumnMap, false, countyVoteshareCutoffMargin, electionYearToCandidateData)
-        
-        stateCandidateData[state] = {}
-        stateTotalVotes[state] = 0
-        
-        for (let regionData of Object.values(mapDateData))
-        {
-          stateTotalVotes[state] += regionData.totalVotes
-          
-          regionData.partyVotesharePercentages.forEach(candidateData => {
-            const candidateName = getRegionCandidateName(candidateData.partyID, regionData, candidateData, candidateNameData)
-            if (!stateCandidateData[state][candidateName])
-            {
-              stateCandidateData[state][candidateName] = {...candidateData}
-            }
-            else
-            {
-              stateCandidateData[state][candidateName].votes += candidateData.votes
-            }
-          })
-        }
-      }
-
-      let aggregatedMapDateData = {}
-      for (let state in stateCandidateData)
-      {
-        let voteshareSortedCandidateData = Object.values(stateCandidateData[state]).map(candidateData => {
-          return {...candidateData, voteshare: candidateData.votes/stateTotalVotes[state]*100}
-        })
-        
-        voteshareSortedCandidateData = voteshareSortedCandidateData.filter((candData) => !isNaN(candData.voteshare))
-        voteshareSortedCandidateData.sort((cand1, cand2) => cand2.voteshare - cand1.voteshare)
-        if (countyVoteshareCutoffMargin != null)
-        {
-          voteshareSortedCandidateData = voteshareSortedCandidateData.filter(candData => candData.voteshare >= countyVoteshareCutoffMargin)
-        }
-        
-        if (voteshareSortedCandidateData.length == 0)
-        {
-          console.log("No candidate data!", state)
-          continue
-        }
-        
-        let greatestMarginPartyID
-        let topTwoMargin
-        
-        if (voteshareSortedCandidateData[0].voteshare > 0)
-        {
-          greatestMarginPartyID = voteshareSortedCandidateData[0].partyID
-          topTwoMargin = voteshareSortedCandidateData[0].voteshare - (voteshareSortedCandidateData[1] ? voteshareSortedCandidateData[1].voteshare : 0)
-        }
-        else
-        {
-          greatestMarginPartyID = TossupParty.getID()
-          topTwoMargin = 0
-        }
-        
-        for (let candidateData of voteshareSortedCandidateData)
-        {
-          if (candidateData.partyID != IndependentGenericParty.getID())
-          {
-            delete candidateData.candidate
-          }
-        }
-        
-        aggregatedMapDateData[state] = {region: state, margin: topTwoMargin, partyID: greatestMarginPartyID, partyVotesharePercentages: voteshareSortedCandidateData, totalVotes: stateTotalVotes[state]}
-      }
-
-      return aggregatedMapDateData
-    }
+    const countyViewingDataFunction = createCountyViewingDataFunction({
+      stateCountyVoteshareFilterFunction,
+      countyColumnMap,
+      countyVoteshareCutoffMargin,
+      electionYearToCandidateData,
+      getRegionCandidateName: (...args) => getRegionCandidateName(...args),
+      tossupPartyID: TossupParty.getID(),
+      independentPartyID: IndependentGenericParty.getID()
+    })
 
     const countyZoomingDataFunction = async (presidentialMapDateData, regionID, isZoomCheck, date, mapSource) => {
       if (!mapSource.getMapData() || (!isZoomCheck && !(await CSVDatabase.isSourceUpdated(mapSource.getID()))))
